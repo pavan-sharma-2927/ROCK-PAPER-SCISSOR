@@ -1,2 +1,4 @@
 # ROCK-PAPER-SCISSOR
-this is my first project in C.
+
+<p1>The project developed by the passion, The Rock, Paper, Scissor game developed using different type of functions and files to showcase my expertise.
+This code contents like Time,string,window.h and even more with different sets of loops and structure to showcase them together.</p1>
