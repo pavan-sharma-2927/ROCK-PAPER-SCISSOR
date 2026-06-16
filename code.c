@@ -141,5 +141,8 @@ int main()
             typeEffect("\t\t\t  | LET'S MAKE IT MORE INTRESTING |\n", 30);
         }
     }
+
+    printf("hii");
+    printf("hello dear");
     return 0;
 }
